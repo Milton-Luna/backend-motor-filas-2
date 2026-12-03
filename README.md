@@ -37,6 +37,7 @@ puertos y solo lo llama el backend principal con la cabecera `X-Service-Token`.
 ```bash
 mvn spring-boot:run      # con las variables de .env.example
 mvn test                 # las pruebas de concurrencia levantan Redis con Testcontainers (requiere Docker)
+mvn checkstyle:check     # complejidad ciclomática máxima de 7 (checkstyle.xml); también corre en mvn verify
 ```
 
 Sin Maven instalado, use la imagen oficial. Necesita el socket de Docker para que Testcontainers
